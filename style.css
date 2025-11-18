@@ -1,0 +1,30 @@
+html {
+  background-color: #ba2a23;
+}
+body {
+  font-family: "Yu Mincho","Hiragino Mincho ProN","Hiragino Mincho Pro","serie";
+  color: #fff;
+  background-color: #fff;
+  width: 45%;
+  margin: 0 auto;
+}
+.omikuji{
+  text-align: center;
+  padding: 20px;
+  border: double 20px #E93429;
+
+}
+
+.omikuji-headline {
+  background-color: #ba2a23;
+  margin-bottom: 20px;
+}
+
+.omikuji-result {
+  margin-bottom: 20px;
+}
+
+.omikuji-button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
